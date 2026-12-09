@@ -19,3 +19,6 @@ FONCTIONS
 
 LIMITES DE CETTE PREMIÈRE VERSION
 Les visuels sont des illustrations graphiques typographiques, pas des photos d'exécution. Les statistiques restent sur le navigateur de cet appareil. Tester sur iPhone avant toute diffusion.
+
+
+MISE A JOUR BLEUE : cette version ajoute une image par exercice et un léger mouvement animé dans l’interface. Pour remplacer la version GitHub : décompresse ce ZIP, ouvre le dépôt, téléverse/remplace les fichiers du dossier forge_training_pwa (y compris le dossier images), puis valide avec Commit changes. GitHub Pages republiera le site. Sur iPhone, ferme puis rouvre l’app ou actualise Safari.
