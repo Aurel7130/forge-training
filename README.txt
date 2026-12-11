@@ -1,24 +1,27 @@
-FORGE TRAINING — KIT PWA
+FORGE TRAINING — VERSION BLEUE ANIMÉE
 
-Fichiers : index.html, styles.css, app.js, manifest.json, sw.js, icon.svg.
+Contenu : application PWA complète, 10 démonstrations GIF animées, sélection du programme et du niveau, minuteur, statistiques locales, navigation entre exercices, signal sonore et cache hors connexion.
+
+PROGRAMMES
+- Découverte : 5 exercices
+- Express : 6 exercices
+- Complète : 10 exercices
+- Intensive : 10 exercices avec intervalles plus longs
+
+NIVEAUX
+- Débutant : intervalles réduits et préparation plus longue
+- Intermédiaire : intervalles standard
+- Avancé : intervalles augmentés et préparation plus courte
+
+ÉCRAN ACTIF
+L'application demande le Screen Wake Lock lorsque le navigateur le permet. Si cette API est absente ou refusée, elle tente un maintien alternatif silencieux via Web Audio. Cette solution de repli reste dépendante du navigateur et du système : sur certains iPhone/iPad, aucun site web ne peut garantir le maintien de l'écran allumé. Garder l'application au premier plan et désactiver temporairement le verrouillage automatique dans iOS si nécessaire.
 
 MISE EN LIGNE
-La PWA doit être publiée sur une adresse HTTPS. Options simples : GitHub Pages, Netlify ou Vercel. Dépose tous les fichiers du dossier à la racine du site.
+Publier tous les fichiers et le dossier images à la racine d'un hébergement HTTPS (GitHub Pages, Netlify ou Vercel). La PWA et le service worker nécessitent HTTPS (sauf localhost).
 
 INSTALLATION IPHONE
 1. Ouvrir l'adresse HTTPS dans Safari.
-2. Toucher Partager.
-3. Choisir « Sur l'écran d'accueil ».
-4. Toucher Ajouter.
+2. Toucher Partager puis « Sur l'écran d'accueil ».
+3. Ajouter l'application.
 
-FONCTIONS
-- 10 exercices, 10 secondes de préparation et 60 secondes par exercice.
-- Pause, suivant, précédent et signal sonore.
-- Statistiques locales sur l'appareil.
-- Cache de l'application pour une ouverture ultérieure hors connexion.
-
-LIMITES DE CETTE PREMIÈRE VERSION
-Les visuels sont des illustrations graphiques typographiques, pas des photos d'exécution. Les statistiques restent sur le navigateur de cet appareil. Tester sur iPhone avant toute diffusion.
-
-
-MISE A JOUR BLEUE : cette version ajoute une image par exercice et un léger mouvement animé dans l’interface. Pour remplacer la version GitHub : décompresse ce ZIP, ouvre le dépôt, téléverse/remplace les fichiers du dossier forge_training_pwa (y compris le dossier images), puis valide avec Commit changes. GitHub Pages republiera le site. Sur iPhone, ferme puis rouvre l’app ou actualise Safari.
+Les statistiques sont conservées localement sur l'appareil.
